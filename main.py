@@ -6,7 +6,7 @@ TEXT = "For ten minutes I blamed the grinder. Then I found your teaspoon in the 
 
 
 def output_dir() -> str:
-    return os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
+    return os.environ.get("MAKEFUN_OUTPUT_DIR") or os.environ.get("OUTPUT_DIR") or "/output"
 
 
 def main() -> None:
